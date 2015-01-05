@@ -1,17 +1,16 @@
+# Hitchwiki API
+
+### MW API
 Hitchwiki works trough MediaWiki API so reading [their documentation](https://www.mediawiki.org/wiki/API:Main_page) first helps a lot.
+* End point: `http://hitchwiki.org/en/api.php`
+* [API Sandbox](https://www.mediawiki.org/wiki/Extension:ApiSandbox): [http://hitchwiki.org/en/Special:ApiSandbox](http://hitchwiki.org/en/Special:ApiSandbox)
 
-**MW API end points:**
-* `http://hitchwiki.org/en/api.php`
-
-**MW [API Sandbox](https://www.mediawiki.org/wiki/Extension:ApiSandbox):**
-* [http://hitchwiki.org/en/Special:ApiSandbox](http://hitchwiki.org/en/Special:ApiSandbox)
-
+### Ask API
 Most of the contents are structured with [Semantic Mediawiki](https://www.semantic-mediawiki.org/) so we also have their “[Ask API](http://semantic-mediawiki.org/wiki/Ask_API)” in use, which uses [Semantic search](https://semantic-mediawiki.org/wiki/Help:Semantic_search) features.
+* Form: [http://hitchwiki.org/en/Special:Ask](http://hitchwiki.org/en/Special:Ask)
+* End point: `http://hitchwiki.org/en/api.php?action=ask&query=`
 
-**Ask API end points:**
-* [http://hitchwiki.org/en/Special:Ask](http://hitchwiki.org/en/Special:Ask) (form)
-
-**Authenticate**
+### Authenticate
 * [oAuth 1.0a](https://www.mediawiki.org/wiki/OAuth/For_Developers) with [MW oAuth extension](https://www.mediawiki.org/wiki/Extension:OAuth)
 
 # Development API
