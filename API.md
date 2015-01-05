@@ -32,11 +32,13 @@ Result example:
         "spots": [{
             "id": "16",
             "location": ["-30.6143", "24.9609"],
-            "category": "Spots"
+            "category": "Spots",
+            "average_rating": "4"
         }, {
             "id": "17",
             "location": ["37.0069", "105.117"],
-            "category": "Spots"
+            "category": "Spots",
+            "average_rating": "3"
         }]
     }
 }
