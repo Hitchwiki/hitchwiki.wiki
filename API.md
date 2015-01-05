@@ -7,8 +7,8 @@ Hitchwiki works trough MediaWiki API so reading [their documentation](https://ww
 
 ### Ask API
 Most of the contents are structured with [Semantic Mediawiki](https://www.semantic-mediawiki.org/) so we also have their “[Ask API](http://semantic-mediawiki.org/wiki/Ask_API)” in use, which uses [Semantic search](https://semantic-mediawiki.org/wiki/Help:Semantic_search) features.
-* Form: [http://hitchwiki.org/en/Special:Ask](http://hitchwiki.org/en/Special:Ask)
 * End point: `http://hitchwiki.org/en/api.php?action=ask&query=`
+* Query builder form: [http://hitchwiki.org/en/Special:Ask](http://hitchwiki.org/en/Special:Ask)
 
 ### Authenticate
 * [oAuth 1.0a](https://www.mediawiki.org/wiki/OAuth/For_Developers) with [MW oAuth extension](https://www.mediawiki.org/wiki/Extension:OAuth)
