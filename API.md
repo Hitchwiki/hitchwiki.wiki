@@ -41,7 +41,8 @@ Result example:
     }
 }
 ```
-* TODO: _add rating to results_
+
+You might find [boundingbox tool](http://boundingbox.klokantech.com/) useful.
 
 #### Place
 * _To be documented_
