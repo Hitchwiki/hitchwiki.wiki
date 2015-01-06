@@ -61,9 +61,9 @@ Access point: `http://hitchwiki.org/offline-maps/[ISO 3166].map`
 
 **List of countries**
 * [HTML](http://hitchwiki.org/offline-maps/)
-* JSON: [`http://hitchwiki.org/offline-maps/list.json`](http://hitchwiki.org/offline-maps/list.json):
+* JSON: [`http://hitchwiki.org/offline-maps/list.json`](http://hitchwiki.org/offline-maps/?format=json):
 ```json
-[]
+[{"file":"BG.map","size":38270815,"modified":1418931190},{"file":"HR.map","size":45421931,"modified":1418933468},{"file":"RS.map","size":29898055,"modified":1419055633}]
 ```
 
 If the file doesn't exist, it gives 404 header error with:
