@@ -61,7 +61,7 @@ Access point: `http://hitchwiki.org/offline-maps/[ISO 3166].map`
 
 **List of countries**
 * [HTML](http://hitchwiki.org/offline-maps/)
-* JSON: [`http://hitchwiki.org/offline-maps/list.json`](http://hitchwiki.org/offline-maps/?format=json):
+* JSON: [`http://hitchwiki.org/offline-maps/?format=json`](http://hitchwiki.org/offline-maps/?format=json):
 ```json
 {
     "BG": {
