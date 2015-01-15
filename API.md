@@ -95,8 +95,8 @@ If the file doesn't exist, it gives 404 header error with:
 
 # Hitchability codes
 * `0` - no rating
-* `1` - very-good
-* `2` - good
+* `1` - senseless
+* `2` - bad
 * `3` - average
-* `4` - bad
-* `5` - senseless
+* `4` - good
+* `5` - very-good
