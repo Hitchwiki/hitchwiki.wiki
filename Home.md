@@ -6,8 +6,14 @@ _The Hitchhiker's Guide to Hitchhiking the World_
 # Development howto
 
 ## Configs
-* Everything is under `configs/(dev|prod)/`
+* Everything is under `./configs`
+
+## Import/export SemanticWiki pages
+* Pages are listed at `./scripts/pages/_pagelist.txt`.
+* Run `sh ./scripts/import.sh` to ''import'' pages (currently does this only for dev Vagrant).
+* Run `sh ./scripts/export.sh` to ''export'' pages (currently does this only for dev Vagrant).
+* By default import/export script will process all the pages listed at _pagelist.txt, but if you need just one page, call script with pagename, for example: `sh ./scripts/import.sh "Form:Spot"`.
 
 ## Adding new language
-* Add it to `configs/(dev|prod)/languages.ini`
+* Add it to `./configs/languages.ini`
 * Run `sh scripts/language.sh code` where `code` is two letter language code, eg. `de` for Germany
