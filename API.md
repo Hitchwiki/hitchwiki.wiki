@@ -100,3 +100,11 @@ If the file doesn't exist, it gives 404 header error with:
 * `3` - average
 * `4` - good
 * `5` - very-good
+
+# Colors
+* `#` - no rating
+* `#` - senseless
+* `#` - bad
+* `#` - average
+* `#` - good
+* `#` - very-good
