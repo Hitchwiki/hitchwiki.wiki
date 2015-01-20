@@ -102,9 +102,9 @@ If the file doesn't exist, it gives 404 header error with:
 * `5` - very-good
 
 # Colors
-* `#` - no rating
-* `#` - senseless
-* `#` - bad
-* `#` - average
-* `#` - good
-* `#` - very-good
+* `gray` - no rating
+* `#2c5500` - senseless
+* `#6c8935` - bad
+* `#a2a421` - average
+* `#e2921f` - good
+* `#d7191c` - very-good
