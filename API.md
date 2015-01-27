@@ -102,11 +102,11 @@ If the file doesn't exist, it gives 404 header error with:
 * `5` - very-good
 
 # Colors
-* `gray` - no rating
-* `#d7191c` - senseless
-* `#e2921f` - bad
-* `#a2a421` - average
-* `#6c8935` - good
-* `#2c5500` - very-good
-
 [Adobe Color file](https://color.adobe.com/Hitchwiki-ratings-color-theme-5265153/)
+
+* `#7F7F7F` - no rating
+* `#BC2C00` - senseless
+* `#E58200` - bad
+* `#A09800` - average
+* `#547A2F` - good
+* `#165E19` - very-good
