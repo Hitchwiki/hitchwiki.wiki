@@ -215,3 +215,106 @@ Response:
     }
 }
 ```
+
+# Custom HW spot/country rating API
+
+### Add rating to spot/country
+
+URL: `/en/api.php?action=hwaddrating&format=json`
+
+POST data:
+```json
+{
+  "pageid": 21650,
+  "rating": 5,
+  "token": "89bd6435cc9fe5030091b816d8d53432+\"
+}
+```
+
+Response:
+```json
+{
+    "query": {
+        "average": 4.33,
+        "count": 3,
+        "pageid": 21650,
+        "timestamp": "20150206115456"
+    }
+}
+```
+
+### Delete a comment of a spot
+
+URL: `/en/api.php?action=hwaddcomment&format=json`
+
+POST data:
+```json
+{
+  "comment_id": 9146,
+  "token": "89bd6435cc9fe5030091b816d8d53432+\"
+}
+```
+
+Response:
+```json
+{
+    "query": {
+        "count": 1,
+        "pageid": 1
+    }
+}
+```
+
+### Get comments for a spot
+
+URL: `/en/api.php?action=hwgetcomments&format=json&pageid=1&dontparse=0`
+
+Response:
+```json
+{
+    "query": {
+        "comments": [
+            {
+                "pageid": 1,
+                "comment_id": 9145,
+                "commenttext": "<p>new comment here!\n</p>",
+                "timestamp": "20150206102722",
+                "user_id": 0,
+                "user_name": ""
+            },
+            {
+                "pageid": 1,
+                "comment_id": 9147,
+                "commenttext": "<p>cool beans of a spot!\\nwaited <b>4 hours</b>, and got picked by a camel\n</p>",
+                "timestamp": "20150206112401",
+                "user_id": 22474,
+                "user_name": "Hitchbot"
+            }
+        ]
+    }
+}
+```
+
+### Get comment counts for one or more spots
+
+URL: `/en/api.php?action=hwgetcommentscount&format=json&pageid=1%7C17256`
+
+`%7C` stands for `|` (the vertical bar/pipe character)
+
+Response:
+```json
+{
+    "query": {
+        "comment_counts": [
+            {
+                "pageid": 1,
+                "comment_count": 2
+            },
+            {
+                "pageid": 17256,
+                "comment_count": 7
+            }
+        ]
+    }
+}
+```
