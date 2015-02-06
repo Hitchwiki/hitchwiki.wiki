@@ -267,7 +267,7 @@ Response:
 
 ### Get ratings for a spot
 
-URL: `/en/api.php?action=hwgetratings&format=json&pageid=21650`
+URL: `/en/api.php?action=hwavgrating&format=json&pageid=21650%7C12952&user_id=22474`
 
 Response:
 ```json
