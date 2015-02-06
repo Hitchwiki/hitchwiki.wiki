@@ -265,7 +265,7 @@ Response:
 }
 ```
 
-### Get ratings for a spot
+### Get ratings for a spot/country
 
 URL: `/en/api.php?action=hwavgrating&format=json&pageid=21650%7C12952&user_id=22474`
 
@@ -297,20 +297,24 @@ Response:
 
 URL: `/en/api.php?action=hwavgrating&format=json&pageid=21650%7C12952&user_id=22474`
 
-`%7C` stands for `|` (the vertical bar/pipe character)
-
 Response:
 ```json
 {
     "query": {
-        "comment_counts": [
+        "ratings": [
             {
-                "pageid": 1,
-                "comment_count": 2
+                "pageid": 12952,
+                "rating_average": 4,
+                "rating_count": 1,
+                "rating_user": -1,
+                "timestamp_user": ""
             },
             {
-                "pageid": 17256,
-                "comment_count": 7
+                "pageid": 21650,
+                "rating_average": 4.33,
+                "rating_count": 3,
+                "rating_user": 5,
+                "timestamp_user": "20150206115456"
             }
         ]
     }
