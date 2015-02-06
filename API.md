@@ -112,3 +112,24 @@ If the file doesn't exist, it gives 404 header error with:
 * `#165E19` - very-good
 
 You can use [same graphics](https://github.com/Hitchwiki/hitchwiki-graphics/tree/master/map-icons/hh-spot) as we use to present spots.
+
+# Custom HW MediaWiki extensions API
+
+URL: /en/api.php?action=hwaddcomment&format=json
+POST data:
+```
+  commenttext=cool beans of a spot!\nwaited '''4 hours''', and got picked by a camel
+  pageid=1
+  token=89bd6435cc9fe5030091b816d8d53432+\
+```
+Response:
+```
+{
+    "query": {
+        "count": 2,
+        "pageid": 1,
+        "comment_id": 9146,
+        "timestamp": "20150206110646"
+    }
+}
+```
