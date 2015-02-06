@@ -113,7 +113,7 @@ If the file doesn't exist, it gives 404 header error with:
 
 You can use [same graphics](https://github.com/Hitchwiki/hitchwiki-graphics/tree/master/map-icons/hh-spot) as we use to present spots.
 
-# Custom HW MediaWiki extensions API
+# API of custom HW MediaWiki extensions
 
 ### Add comment to a spot
 
@@ -140,3 +140,24 @@ Response:
 }
 ```
 
+### Delete a comment of a spot
+
+URL: `/en/api.php?action=hwaddcomment&format=json`
+
+POST data:
+```json
+{
+  "comment_id": 9146,
+  "token": "89bd6435cc9fe5030091b816d8d53432+\"
+}
+```
+
+Response:
+```json
+{
+    "query": {
+        "count": 1,
+        "pageid": 1
+    }
+}
+```
