@@ -383,12 +383,12 @@ Response:
 
 ### Delete a waiting time of a spot
 
-URL: `/en/api.php?action=hwdeleterating&format=json`
+URL: `/en/api.php?action=hwdeletewaitingtime&format=json`
 
 POST data:
 ```json
 {
-  "pageid": 21650,
+  "waiting_time_id: 20746,
   "token": "89bd6435cc9fe5030091b816d8d53432+\"
 }
 ```
@@ -397,8 +397,10 @@ Response:
 ```json
 {
     "query": {
-        "average": 4,
-        "count": 2,
+        "average": 10,
+        "min": 10,
+        "max": 10,
+        "count": 1,
         "pageid": 21650
     }
 }
@@ -454,26 +456,19 @@ Response:
 
 ### Get average waiting time for one or more spots
 
-URL: `/en/api.php?action=hwavgrating&format=json&pageid=21650%7C12952&user_id=22474`
+URL: `/en/api.php?action=hwavgwaitingtime&format=json&pageid=21650%7C12952`
 
 Response:
 ```json
 {
     "query": {
-        "ratings": [
-            {
-                "pageid": 12952,
-                "rating_average": 4,
-                "rating_count": 1,
-                "rating_user": -1,
-                "timestamp_user": ""
-            },
+        "waiting_times": [
             {
                 "pageid": 21650,
-                "rating_average": 4.33,
-                "rating_count": 3,
-                "rating_user": 5,
-                "timestamp_user": "20150206115456"
+                "waiting_time_average": 13,
+                "waiting_time_min": 10,
+                "waiting_time_max": 15,
+                "waiting_time_count": 2
             }
         ]
     }
