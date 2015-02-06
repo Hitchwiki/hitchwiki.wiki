@@ -406,57 +406,48 @@ Response:
 
 ### Get waiting times for a spot
 
-URL: `/en/api.php?action=hwgetratings&format=json&pageid=21650`
+URL: `/en/api.php?action=hwgetwaitingtimes&format=json&pageid=21650`
 
 Response:
 ```json
 {
     "query": {
-        "ratings": [
+        "waiting_times": [
             {
                 "pageid": 21650,
-                "rating": 4,
-                "timestamp": "20120721175348",
+                "waiting_time_id": 5648,
+                "waiting_time": 10,
+                "timestamp": "20120721175357",
                 "user_id": 5510,
                 "user_name": "F.arbolino"
             },
             {
                 "pageid": 21650,
-                "rating": 4,
-                "timestamp": "20131027194121",
-                "user_id": 11444,
-                "user_name": "Sorokin"
-            },
-            {
-                "pageid": 21650,
-                "rating": 5,
-                "timestamp": "20150206115456",
+                "waiting_time_id": 20746,
+                "waiting_time": 15,
+                "timestamp": "20150206125208",
                 "user_id": 22474,
                 "user_name": "Hitchbot"
             }
         ],
-        "distribution": {
-            "1": {
-                "count": 0,
-                "percentage": 0
-            },
-            "2": {
-                "count": 0,
-                "percentage": 0
-            },
-            "3": {
-                "count": 0,
-                "percentage": 0
-            },
-            "4": {
+        "distribution": [
+            {
                 "count": 2,
-                "percentage": 66.667
+                "percentage": 100
             },
-            "5": {
-                "count": 1,
-                "percentage": 33.333
+            {
+                "count": 0,
+                "percentage": 0
+            },
+            {
+                "count": 0,
+                "percentage": 0
+            },
+            {
+                "count": 0,
+                "percentage": 0
             }
-        }
+        ]
     }
 }
 ```
