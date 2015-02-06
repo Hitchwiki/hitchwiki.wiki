@@ -243,14 +243,14 @@ Response:
 }
 ```
 
-### Delete a comment of a spot
+### Delete a rating of a spot/country
 
-URL: `/en/api.php?action=hwaddcomment&format=json`
+URL: `/en/api.php?action=hwdeleterating&format=json`
 
 POST data:
 ```json
 {
-  "comment_id": 9146,
+  "pageid": 21650,
   "token": "89bd6435cc9fe5030091b816d8d53432+\"
 }
 ```
@@ -259,8 +259,9 @@ Response:
 ```json
 {
     "query": {
-        "count": 1,
-        "pageid": 1
+        "average": 4,
+        "count": 2,
+        "pageid": 21650
     }
 }
 ```
