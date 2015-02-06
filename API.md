@@ -265,32 +265,59 @@ Response:
 }
 ```
 
-### Get comments for a spot
+### Get ratings for a spot
 
-URL: `/en/api.php?action=hwgetcomments&format=json&pageid=1&dontparse=0`
+URL: `/en/api.php?action=hwgetratings&format=json&pageid=21650`
 
 Response:
 ```json
 {
     "query": {
-        "comments": [
+        "ratings": [
             {
-                "pageid": 1,
-                "comment_id": 9145,
-                "commenttext": "<p>new comment here!\n</p>",
-                "timestamp": "20150206102722",
-                "user_id": 0,
-                "user_name": ""
+                "pageid": 21650,
+                "rating": 4,
+                "timestamp": "20120721175348",
+                "user_id": 5510,
+                "user_name": "F.arbolino"
             },
             {
-                "pageid": 1,
-                "comment_id": 9147,
-                "commenttext": "<p>cool beans of a spot!\\nwaited <b>4 hours</b>, and got picked by a camel\n</p>",
-                "timestamp": "20150206112401",
+                "pageid": 21650,
+                "rating": 4,
+                "timestamp": "20131027194121",
+                "user_id": 11444,
+                "user_name": "Sorokin"
+            },
+            {
+                "pageid": 21650,
+                "rating": 5,
+                "timestamp": "20150206115456",
                 "user_id": 22474,
                 "user_name": "Hitchbot"
             }
-        ]
+        ],
+        "distribution": {
+            "1": {
+                "count": 0,
+                "percentage": 0
+            },
+            "2": {
+                "count": 0,
+                "percentage": 0
+            },
+            "3": {
+                "count": 0,
+                "percentage": 0
+            },
+            "4": {
+                "count": 2,
+                "percentage": 66.667
+            },
+            "5": {
+                "count": 1,
+                "percentage": 33.333
+            }
+        }
     }
 }
 ```
