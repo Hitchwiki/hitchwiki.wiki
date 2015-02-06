@@ -216,17 +216,17 @@ Response:
 }
 ```
 
-# Custom HW spot waiting time API
+# Custom HW spot/country rating API
 
-### Add waiting time to a spot/country
+### Add rating to spot/country
 
-URL: `/en/api.php?action=hwaddwaitingtime&format=json`
+URL: `/en/api.php?action=hwaddrating&format=json`
 
 POST data:
 ```json
 {
   "pageid": 21650,
-  "waiting_time": 15,
+  "rating": 5,
   "token": "89bd6435cc9fe5030091b816d8d53432+\"
 }
 ```
@@ -235,13 +235,10 @@ Response:
 ```json
 {
     "query": {
-        "average": 13,
-        "min": 10,
-        "max": 15,
-        "count": 2,
+        "average": 4.33,
+        "count": 3,
         "pageid": 21650,
-        "waiting_time_id": 20746,
-        "timestamp": "20150206125208"
+        "timestamp": "20150206115456"
     }
 }
 ```
@@ -354,17 +351,17 @@ Response:
 }
 ```
 
-# Custom HW spot/country rating API
+# Custom HW spot waiting time API
 
-### Add rating to spot/country
+### Add waiting time to a spot
 
-URL: `/en/api.php?action=hwaddrating&format=json`
+URL: `/en/api.php?action=hwaddwaitingtime&format=json`
 
 POST data:
 ```json
 {
   "pageid": 21650,
-  "rating": 5,
+  "waiting_time": 15,
   "token": "89bd6435cc9fe5030091b816d8d53432+\"
 }
 ```
@@ -373,15 +370,18 @@ Response:
 ```json
 {
     "query": {
-        "average": 4.33,
-        "count": 3,
+        "average": 13,
+        "min": 10,
+        "max": 15,
+        "count": 2,
         "pageid": 21650,
-        "timestamp": "20150206115456"
+        "waiting_time_id": 20746,
+        "timestamp": "20150206125208"
     }
 }
 ```
 
-### Delete a rating of a spot/country
+### Delete a waiting time of a spot
 
 URL: `/en/api.php?action=hwdeleterating&format=json`
 
@@ -404,7 +404,7 @@ Response:
 }
 ```
 
-### Get ratings for a spot/country
+### Get waiting times for a spot
 
 URL: `/en/api.php?action=hwgetratings&format=json&pageid=21650`
 
@@ -461,7 +461,7 @@ Response:
 }
 ```
 
-### Get average ratings for one or more spots/countries
+### Get average waiting time for one or more spots
 
 URL: `/en/api.php?action=hwavgrating&format=json&pageid=21650%7C12952&user_id=22474`
 
