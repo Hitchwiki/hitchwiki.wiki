@@ -176,8 +176,8 @@ Response:
                 "comment_id": 9145,
                 "commenttext": "<p>new comment here!\n</p>",
                 "timestamp": "20150206102722",
-                "user_id": 22474,
-                "user_name": "Hitchbot"
+                "user_id": 0,
+                "user_name": ""
             },
             {
                 "pageid": 1,
