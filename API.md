@@ -161,3 +161,33 @@ Response:
     }
 }
 ```
+
+### Get comments for a spot
+
+URL: `/en/api.php?action=hwgetcomments&format=json&pageid=1&dontparse=0`
+
+Response:
+```json
+{
+    "query": {
+        "comments": [
+            {
+                "pageid": 1,
+                "comment_id": 9145,
+                "commenttext": "<p>new comment here!\n</p>",
+                "timestamp": "20150206102722",
+                "user_id": 22474,
+                "user_name": "Hitchbot"
+            },
+            {
+                "pageid": 1,
+                "comment_id": 9147,
+                "commenttext": "<p>cool beans of a spot!\\nwaited <b>4 hours</b>, and got picked by a camel\n</p>",
+                "timestamp": "20150206112401",
+                "user_id": 22474,
+                "user_name": "Hitchbot"
+            }
+        ]
+    }
+}
+```
