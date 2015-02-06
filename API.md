@@ -191,3 +191,27 @@ Response:
     }
 }
 ```
+
+### Get comment counts for one or more spots
+
+URL: `/en/api.php?action=hwgetcommentscount&format=json&pageid=1%7C17256`
+
+`%7C` stands for `|` (the vertical bar/pipe character)
+
+Response:
+```json
+{
+    "query": {
+        "comment_counts": [
+            {
+                "pageid": 1,
+                "comment_count": 2
+            },
+            {
+                "pageid": 17256,
+                "comment_count": 7
+            }
+        ]
+    }
+}
+```
