@@ -388,7 +388,7 @@ URL: `/en/api.php?action=hwdeletewaitingtime&format=json`
 POST data:
 ```json
 {
-  "waiting_time_id: 20746,
+  "waiting_time_id": 20746,
   "token": "89bd6435cc9fe5030091b816d8d53432+\"
 }
 ```
