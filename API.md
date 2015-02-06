@@ -113,7 +113,7 @@ If the file doesn't exist, it gives 404 header error with:
 
 You can use [same graphics](https://github.com/Hitchwiki/hitchwiki-graphics/tree/master/map-icons/hh-spot) as we use to present spots.
 
-# API of custom HW MediaWiki extensions
+# Custom HW spot comment API
 
 ### Add comment to a spot
 
