@@ -115,12 +115,12 @@ You can use [same graphics](https://github.com/Hitchwiki/hitchwiki-graphics/tree
 
 # Custom HW MediaWiki extensions API
 
-### Add comment
+### Add comment to a spot
 
 URL: `/en/api.php?action=hwaddcomment&format=json`
 
 POST data:
-```
+```json
 {
   "commenttext": "cool beans of a spot!\nwaited '''4 hours''', and got picked by a camel",
   "pageid": "1",
@@ -129,7 +129,7 @@ POST data:
 ```
 
 Response:
-```
+```json
 {
     "query": {
         "count": 2,
@@ -139,3 +139,4 @@ Response:
     }
 }
 ```
+
