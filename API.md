@@ -216,6 +216,144 @@ Response:
 }
 ```
 
+# Custom HW spot waiting time API
+
+### Add waiting time to a spot/country
+
+URL: `/en/api.php?action=hwaddwaitingtime&format=json`
+
+POST data:
+```json
+{
+  "pageid": 21650,
+  "waiting_time": 15,
+  "token": "89bd6435cc9fe5030091b816d8d53432+\"
+}
+```
+
+Response:
+```json
+{
+    "query": {
+        "average": 13,
+        "min": 10,
+        "max": 15,
+        "count": 2,
+        "pageid": 21650,
+        "waiting_time_id": 20746,
+        "timestamp": "20150206125208"
+    }
+}
+```
+
+### Delete a rating of a spot/country
+
+URL: `/en/api.php?action=hwdeleterating&format=json`
+
+POST data:
+```json
+{
+  "pageid": 21650,
+  "token": "89bd6435cc9fe5030091b816d8d53432+\"
+}
+```
+
+Response:
+```json
+{
+    "query": {
+        "average": 4,
+        "count": 2,
+        "pageid": 21650
+    }
+}
+```
+
+### Get ratings for a spot/country
+
+URL: `/en/api.php?action=hwgetratings&format=json&pageid=21650`
+
+Response:
+```json
+{
+    "query": {
+        "ratings": [
+            {
+                "pageid": 21650,
+                "rating": 4,
+                "timestamp": "20120721175348",
+                "user_id": 5510,
+                "user_name": "F.arbolino"
+            },
+            {
+                "pageid": 21650,
+                "rating": 4,
+                "timestamp": "20131027194121",
+                "user_id": 11444,
+                "user_name": "Sorokin"
+            },
+            {
+                "pageid": 21650,
+                "rating": 5,
+                "timestamp": "20150206115456",
+                "user_id": 22474,
+                "user_name": "Hitchbot"
+            }
+        ],
+        "distribution": {
+            "1": {
+                "count": 0,
+                "percentage": 0
+            },
+            "2": {
+                "count": 0,
+                "percentage": 0
+            },
+            "3": {
+                "count": 0,
+                "percentage": 0
+            },
+            "4": {
+                "count": 2,
+                "percentage": 66.667
+            },
+            "5": {
+                "count": 1,
+                "percentage": 33.333
+            }
+        }
+    }
+}
+```
+
+### Get average ratings for one or more spots/countries
+
+URL: `/en/api.php?action=hwavgrating&format=json&pageid=21650%7C12952&user_id=22474`
+
+Response:
+```json
+{
+    "query": {
+        "ratings": [
+            {
+                "pageid": 12952,
+                "rating_average": 4,
+                "rating_count": 1,
+                "rating_user": -1,
+                "timestamp_user": ""
+            },
+            {
+                "pageid": 21650,
+                "rating_average": 4.33,
+                "rating_count": 3,
+                "rating_user": 5,
+                "timestamp_user": "20150206115456"
+            }
+        ]
+    }
+}
+```
+
 # Custom HW spot/country rating API
 
 ### Add rating to spot/country
