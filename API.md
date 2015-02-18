@@ -1,5 +1,7 @@
 # Hitchwiki API
 
+_Note that this documentation refers to development version and isn't live yet._
+
 ### MW API
 Hitchwiki works trough MediaWiki API so reading [their documentation](https://www.mediawiki.org/wiki/API:Main_page) first helps a lot.
 * End point: `http://hitchwiki.org/en/api.php`
