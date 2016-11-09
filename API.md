@@ -2,6 +2,8 @@
 
 _Note that this documentation refers to development version and isn't live yet._
 
+You might find [these libraries](https://www.mediawiki.org/wiki/API:Client_code) useful.
+
 ### MW API
 Hitchwiki works trough MediaWiki API so reading [their documentation](https://www.mediawiki.org/wiki/API:Main_page) first helps a lot.
 * End point: `http://hitchwiki.org/en/api.php`
