@@ -53,50 +53,6 @@ You might find [boundingbox tool](http://boundingbox.klokantech.com/) useful.
 #### Place
 * _To be documented_
 
-# Offline vector maps
-Formatted for [MapsForge](https://github.com/mapsforge/mapsforge).
-
-Access point: `http://hitchwiki.org/offline-maps/[ISO 3166].map`
-
-**Examples**
-* http://hitchwiki.org/offline-maps/BG.map (Bulgaria, 36M)
-* http://hitchwiki.org/offline-maps/RS.map (Serbia, 29M)
-* http://hitchwiki.org/offline-maps/HR.map (Croatia, 43M)
-
-**List of countries**
-* [HTML](http://hitchwiki.org/offline-maps/)
-* JSON: [`http://hitchwiki.org/offline-maps/?format=json`](http://hitchwiki.org/offline-maps/?format=json):
-```json
-{
-    "BG": {
-        "file": "BG.map",
-        "size": 38270815,
-        "modified": 1418931190,
-        "name": "Bulgaria"
-    },
-    "HR": {
-        "file": "HR.map",
-        "size": 45421931,
-        "modified": 1418933468,
-        "name": "Croatia"
-    },
-    "RS": {
-        "file": "RS.map",
-        "size": 29898055,
-        "modified": 1419055633,
-        "name": "Serbia"
-    }
-}
-```
-
-If the file doesn't exist, it gives 404 header error with:
-```json
-{
-    "error": "File does not exist",
-    "code": 404
-}
-```
-
 # Hitchability codes
 * `0` - no rating
 * `1` - senseless
