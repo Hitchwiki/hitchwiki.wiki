@@ -54,21 +54,14 @@ You might find [boundingbox tool](http://boundingbox.klokantech.com/) useful.
 * _To be documented_
 
 # Hitchability codes and colors
-#### Codes
-* `0` - no rating
-* `1` - senseless
-* `2` - bad
-* `3` - average
-* `4` - good
-* `5` - very-good
-
-#### Colors
-* `#7F7F7F` - no rating
-* `#BC2C00` - senseless
-* `#E57800` - bad
-* `#A09800` - average
-* `#547A2F` - good
-* `#165E19` - very-good
+| Code | Color     | Verbal    |
+|------|-----------|-----------|
+| 0    | `#7F7F7F` | no rating |
+| 1    | `#BC2C00` | senseless |
+| 2    | `#E57800` | bad       |
+| 3    | `#A09800` | average   |
+| 4    | `#547A2F` | good      |
+| 5    | `#165E19` | very-good |
 
 You can use [same graphics](https://github.com/Hitchwiki/hitchwiki-graphics/tree/master/map-icons/hh-spot) as we use to present spots.
 
