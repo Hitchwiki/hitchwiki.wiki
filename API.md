@@ -15,7 +15,7 @@ Most of the contents are structured with [Semantic Mediawiki](https://www.semant
 * Query builder form: [http://hitchwiki.org/en/Special:Ask](http://hitchwiki.org/en/Special:Ask)
 
 ### Authenticate
-* [oAuth 1.0a](https://www.mediawiki.org/wiki/OAuth/For_Developers) with [MW oAuth extension](https://www.mediawiki.org/wiki/Extension:OAuth)
+* See https://www.mediawiki.org/wiki/API:Login
 
 # Development API
 Use `.dev` instead of `.org` to use same end points with your local development environment.
@@ -53,7 +53,8 @@ You might find [boundingbox tool](http://boundingbox.klokantech.com/) useful.
 #### Place
 * _To be documented_
 
-# Hitchability codes
+# Hitchability codes and colors
+#### Codes
 * `0` - no rating
 * `1` - senseless
 * `2` - bad
@@ -61,9 +62,7 @@ You might find [boundingbox tool](http://boundingbox.klokantech.com/) useful.
 * `4` - good
 * `5` - very-good
 
-# Colors
-[Adobe Color file](https://color.adobe.com/Hitchwiki-ratings-color-theme-5265153/)
-
+#### Colors
 * `#7F7F7F` - no rating
 * `#BC2C00` - senseless
 * `#E57800` - bad
