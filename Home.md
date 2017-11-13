@@ -4,7 +4,7 @@ _The Hitchhiker's Guide to Hitchhiking the World_
 [Hitchwiki](http://hitchwiki.org/) is a collaborative website for gathering information about [hitchhiking](http://hitchwiki.org/en/Hitchhiking) and other ways of extremely cheap ways of transport. It is maintained by many active hitchhikers all around the world. We have information about how to hitch out of big cities, how to cover long distances, maps and many more tips.
 
 # Development howto
-- See [INSTALL.md](https://github.com/traumschule/hitchwiki/blob/ansible/INSTALL.md) for setting up the [backend](https://github.com/Hitchwiki/hitchwiki/issues?q=is%3Aissue+is%3Aopen+label%3Abackend).
+- See [INSTALL.md](https://github.com/Hitchwiki/hitchwiki/blob/ansible/INSTALL.md) and [this ticket](https://github.com/Hitchwiki/hitchwiki/issues/172) to set up the [backend](https://github.com/Hitchwiki/hitchwiki/issues?q=is%3Aissue+is%3Aopen+label%3Abackend) with [Ansible](https://github.com/Hitchwiki/hitchwiki/tree/master/scripts/ansible).
 - To tweak the [frontend](https://github.com/Hitchwiki/hitchwiki/issues?q=is%3Aissue+is%3Aopen+label%3Afrontend), try https://beta.hitchwiki.org and use the browser specific development tools.
 
 ## Configs
