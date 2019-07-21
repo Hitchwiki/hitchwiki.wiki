@@ -5,7 +5,7 @@ _The Hitchhiker's Guide to Hitchhiking the World_
 
 # Development howto
 - See [INSTALL.md](https://github.com/Hitchwiki/hitchwiki/blob/ansible/INSTALL.md) and [this ticket](https://github.com/Hitchwiki/hitchwiki/issues/172) to set up the [backend](https://github.com/Hitchwiki/hitchwiki/issues?q=is%3Aissue+is%3Aopen+label%3Abackend) with [Ansible](https://github.com/Hitchwiki/hitchwiki/tree/master/scripts/ansible).
-- To tweak the [frontend](https://github.com/Hitchwiki/hitchwiki/issues?q=is%3Aissue+is%3Aopen+label%3Afrontend), try https://beta.hitchwiki.org and use the browser specific development tools.
+- To tweak the [frontend](https://github.com/Hitchwiki/hitchwiki/issues?q=is%3Aissue+is%3Aopen+label%3Afrontend), use the browser specific development tools.
 
 ## Configs
 * Everything is under `./configs`
