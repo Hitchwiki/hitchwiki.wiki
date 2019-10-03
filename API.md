@@ -1,3 +1,8 @@
+*****This seems deprecated*****
+
+--------
+
+
 # Hitchwiki API
 
 _Note that this documentation refers to development version and isn't live yet._
